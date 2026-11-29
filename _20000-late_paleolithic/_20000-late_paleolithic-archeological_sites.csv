@@ -1,0 +1,31 @@
+lat;lon;name;importance;type;source;historicity_placement;historical_year_start;historical_year_end;valid_year_start;valid_year_end;historicity_dating;notes
+45.016667;21.833333;Peștera cu Oase;;skeletal;https://en.wikipedia.org/wiki/Pe%C8%99tera_cu_Oase;historical;-42000;-37000;-42000;-20000;informed;some of the oldest European early modern human remains
+56.176111;40.5025;Sungir;;combined;https://en.wikipedia.org/wiki/Sungir;historical;-30500;-30000;-30500;-20000;inconclusive;
+51.550086;-4.255186;Goat's Hole (Paviland) Cave;;combined;https://en.wikipedia.org/wiki/Red_Lady_of_Paviland;historical;-34000;-34000;-34000;-20000;informed;partial male skeleton dyed in red ochre
+44.940278;1.009722;Cro-Magnon;1;combined;https://en.wikipedia.org/wiki/Cro-Magnon_rock_shelter;historical;-28000;-28000;-28000;-20000;informed;site of the discovery of anatomically modern human remains
+48.549167;10.1725;Hohlenstein-Stadel;;art;https://en.wikipedia.org/wiki/Lion-man_of_Hohlenstein-Stadel;historical;-41000;-35000;-41000;-20000;informed;oldest confirmed statue ever discovered
+48.379167;9.755556;Hohle Fels;;art;https://en.wikipedia.org/wiki/Venus_of_Hohle_Fels;historical;-42000;-40000;-42000;-20000;informed;oldest undisputed example of a depiction of a human being
+44.3875;4.414167;Chauvet-Pont-d'Arc;;cave_painting;https://en.wikipedia.org/wiki/Chauvet_Cave;historical;-32000;-30000;-32000;-20000;inconclusive;some of the best-preserved figurative cave paintings in the world
+43.292222;-3.965278;El Castillo;;cave_painting;https://en.wikipedia.org/wiki/Cave_of_El_Castillo;historical;-40000;-40000;-40000;-20000;inconclusive;extensive sequence of images executed in charcoal and red ochre
+48.877778;16.652222;Dolní Věstonice;;art;"https://en.wikipedia.org/wiki/Venus_of_Doln%C3%AD_V%C4%9Bstonice; https://en.wikipedia.org/wiki/Doln%C3%AD_V%C4%9Bstonice_(archaeological_site)";historical;-31000;-22000;-31000;-20000;inconclusive;oldest ceramic figurine, figurines representing specific persons, one of oldest known ceramic articles in the world
+51.385833;39.051667;Kostyonki–Borshchyovo (Kostenki);;combined;https://en.wikipedia.org/wiki/Kostyonki%E2%80%93Borshchyovo;historical;-40000;-30000;-40000;-20000;inconclusive;
+39.657778;115.871389;Tianyuan;;skeletal;"https://en.wikipedia.org/wiki/Tianyuan_man; https://en.wikipedia.org/wiki/Tianyuan_Cave";historical;-42000;-39000;-42000;-20000;informed;one of the earliest modern humans to inhabit East Asia
+3.813889;113.781389;Niah Caves;;combined;https://en.wikipedia.org/wiki/Niah_National_Park;historical;-46000;-34000;-46000;-20000;inconclusive;
+6.601667;80.218333;Fa Hien;;combined;"https://en.wikipedia.org/wiki/Fa_Hien_Cave; https://web.archive.org/web/20260915055135/https://lankalibrary.com/geo/dera1.html";historical;-34000;-33000;-34000;-20000;inconclusive;
+-5.003056;119.694444;Leang-Leang Caves;;cave_painting;https://en.wikipedia.org/wiki/Caves_in_the_Maros-Pangkep_karst;historical;-51200;-43900;-50000;-20000;inconclusive;world's oldest known painting, among the oldest known figurative and narrative art
+52.850045;103.517383;Mal'ta;;art;https://en.wikipedia.org/wiki/Mal%27ta%E2%80%93Buret%27_culture;historical;-24000;-23000;-24000;-20000;informed;
+38.29;106.505;Shuidonggou;;stone tools;"https://www.sciencedirect.com/science/article/abs/pii/S0305440312002907?via%3Dihub; https://en.wikipedia.org/wiki/Shuidonggou";historical;-32000;-20000;-32000;-20000;inconclusive;
+32.722093;35.572143;Ohalo II;;combined;https://en.wikipedia.org/wiki/Ohalo_II;historical;-23000;-23000;-23000;-20000;informed;earliest brushwood dwellings and evidence for the earliest small-scale plant cultivation
+70.723611;135.429722;Yana Rhinoceros Horn Site;;combined;https://en.wikipedia.org/wiki/Yana_Rhinoceros_Horn_Site;historical;-32000;-32000;-32000;-20000;informed;earliest archaeological evidence for human settlement north of the Arctic Circle
+31.466667;88.8;Nwya Devu;;stone tools;https://en.wikipedia.org/wiki/Nwya_Devu;historical;-40000;-30000;-40000;-20000;informed;highest known archaeological site from the Paleolithic
+33.567028;48.273917;Yafteh;;stone tools;https://en.wikipedia.org/wiki/Yafteh;historical;-35000;-28000;-35000;-20000;informed;
+-33.75;143.083333;Lake Mungo;;skeletal;https://en.wikipedia.org/wiki/Lake_Mungo_remains;historical;-40000;-25000;-40000;-20000;inconclusive;one of the world's oldest known cremations
+-31.566667;25.966667;Hofmeyr;;skeletal;https://en.wikipedia.org/wiki/Hofmeyr_Skull;historical;-36000;-36000;-36000;-20000;informed;
+26.7815268;31.3719454;Nazlet Khater;;combined;https://en.wikipedia.org/wiki/Nazlet_Khater;historical;-33000;-33000;-33000;-20000;informed;
+34.810556;-2.408333;Taforalt;;combined;https://en.wikipedia.org/wiki/Taforalt;historical;-21200;-10600;-21200;-20000;inconclusive;dozens of burials with some showing evidence of postmortem processing
+-27.0249;31.9889;Border Cave;;art;"https://en.wikipedia.org/wiki/Lebombo_bone; https://en.wikipedia.org/wiki/Border_Cave";historical;-43000;-42000;-43000;-20000;informed;contains Lebombo bone, a bone tool with incised markings
+-0.126969;29.600403;Ishango;;art;https://en.wikipedia.org/wiki/Ishango_bone;historical;-20000;-18000;-20000;-20000;inconclusive;contains Ishango bone, a bone tool and speculated mathematical device
+-27.75;17.1;ǀAi-ǀAis/Richtersveld (Apollo 11 Cave);;cave_painting;https://en.wikipedia.org/wiki/Apollo_11_Cave;historical;-30000;-30000;-30000;-20000;informed;oldest figurative art in Africa
+-0.833333;36.15;Enkapune Ya Muto;;combined;https://en.wikipedia.org/wiki/Enkapune_Ya_Muto;historical;-40000;-40000;-40000;-20000;inconclusive;
+-26.197778;31.031389;Ngwenya Mine;;stone tools;https://en.wikipedia.org/wiki/Ngwenya_Mine;historical;-43000;-41000;-43000;-20000;inconclusive;haematite ore deposit, considered first to be mined for red ochre
+48.316667;15.383333;Willendorf;;art;https://en.wikipedia.org/wiki/Venus_of_Willendorf;historical;-30000;-30000;-30000;-20000;informed;
