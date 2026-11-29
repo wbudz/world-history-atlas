@@ -1,7 +1,7 @@
 # Key information
 When: 50 000 - 20 000 BP
 What: Later Stone Age in Africa, Upper Paleolithic in Eurasia
-Where: Africa, Eurasia, Australia
+Where: Africa, Eurasia, Australia   
 Type: prehistoric
 Scale: 1:45 000 000 (A3 landscape)
 
@@ -14,6 +14,7 @@ This period is also notable for early art, which reflects the development of hum
 # Notes
 * The map presents approximate shapes of landmasses around 20 000 BP (end of presented time period), in major part due to importance of land bridges for human migrations. Landmasses were generated based on current isoline of 120 meters below sea level, with manual adjustments where needed.
 * The dates marking the Upper Paleolithic and Later Stone Age are approximate and may vary by region; end of the included period coincides with the beginning of Mesolithic period in Middle East; Paleolithic period took longer to end in other parts of the world.
+* "Venus" is a customary designation of female figurines produced during Upper Paleolithic period, derived from Roman goddess associated with love and beauty. Statuettes might have been associated with fertility rites but this interpretation is difficult to prove and debated.
 
 # Sources
 Vector and raster Earth data: Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com.
@@ -29,9 +30,9 @@ Additionally:
 Extra information:
 * The lion man from the Stadel Cave in Hohlenstein, Lonetal. Author: Dagmar Hollmann / Wikimedia Commons, License: CC BY-SA 4.0. https://en.wikipedia.org/wiki/Lion-man_of_Hohlenstein-Stadel#/media/File:Loewenmensch1.jpg
 * Venus of Hohle Fels, the earliest known Venus figurine. Cátedra de Cultura Científica de la UPV/EHU, License: CC BY-NC-ND 4.0. https://mujeresconciencia.com/2015/08/31/en-tiempos-paleoliticos-el-significativo-florecer-de-la-imagen-femenina/
-* Replica of paintings in the Chauvet Cave. By HTO - Self-photographed, Public Domain, https://commons.wikimedia.org/w/index.php?curid=6909222
-* Venus of Dolní Věstonice. By Petr Novák, Wikipedia, License: Creative Commons Attribution-Share Alike 2.5 Generic, https://en.wikipedia.org/wiki/File:Vestonicka_venuse_edit.jpg 
-* Female face, ivory carving, Dolní Věstonice, Gravettian, 28 000 - 22 000 BP. License: Creative Commons Attribution-Share Alike 4.0 International, https://en.wikipedia.org/wiki/File:Female_face,_ivory_carving,_Doln%C3%AD_V%C4%9Bstonice,_Gravettian,_28_000_-_22_000_BP.jpg
+* Replica of paintings in the Chauvet Cave. Author: HTO - Self-photographed, Public Domain, https://commons.wikimedia.org/w/index.php?curid=6909222
+* Venus of Dolní Věstonice. Author: Petr Novák, Wikipedia, License: Creative Commons Attribution-Share Alike 2.5 Generic, https://en.wikipedia.org/wiki/File:Vestonicka_venuse_edit.jpg 
+* Female face, ivory carving, Dolní Věstonice, Gravettian, 28 000 - 22 000 BP. Author: Zde. License: Creative Commons Attribution-Share Alike 4.0 International, https://en.wikipedia.org/wiki/File:Female_face,_ivory_carving,_Doln%C3%AD_V%C4%9Bstonice,_Gravettian,_28_000_-_22_000_BP.jpg
 * Apollo 11 stones. Author: Jonathan Keck. License: Creative Commons Attribution-ShareAlike 4.0 International License. https://www.jonathandkeck.com/image-1-apollo-11-stones/
 * Venus of Willendorf. Author: Bjørn Christian Tørrissen, https://bjornfree.com/travel/galleries/. License: Creative Commons Attribution-Share Alike 4.0 International. https://commons.wikimedia.org/wiki/File:Venus_of_Willendorf_-_All_sides.jpg
 * Sulawesi warty pig. Author: Rosa Rubicondior. License: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License. https://rosarubicondior.blogspot.com/2021/01/bad-news-for-creationists-rock-painting.html
