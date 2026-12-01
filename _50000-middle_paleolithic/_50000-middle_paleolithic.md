@@ -25,6 +25,7 @@ Additionally:
 * https://en.wikipedia.org/wiki/Middle_Paleolithic
 
 # Changelog
+2026-12-01: added missing timeline inset and fixed BCE -> BP dating
 2026-11-30: initial version
 
 [^control_of_fire]: https://en.wikipedia.org/wiki/Control_of_fire_by_early_humans
