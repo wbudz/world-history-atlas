@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Remove Unnecessary Groups</name>
+  <id>user.history_atlas.remove_unnecessary_groups</id>
+  <param name="selection_only" type="bool" gui-text="Only process selected objects">false</param>
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="History Atlas"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">remove_unnecessary_groups.py</command>
+  </script>
+</inkscape-extension>
