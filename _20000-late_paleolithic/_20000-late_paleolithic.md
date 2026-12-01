@@ -42,6 +42,7 @@ Extra information:
 
 # Changelog
 2026-11-29: initial version
+2026-12-01: fixed BCE -> BP dating
 
 [^last_glacial_maximum]: https://en.wikipedia.org/wiki/Last_Glacial_Maximum
 [^early_human_migrations]: https://en.wikipedia.org/wiki/Early_human_migrations
