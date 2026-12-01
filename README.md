@@ -17,6 +17,12 @@ At present the project uses [**QGIS**](https://qgis.org) for preparation and col
 
 The intended sequence is to add more maps toward the modern period, making the scope and timing of presented subjects tighter as I move nearer to present time.
 
+## List of Contents
+
+See [List of available maps](maps.md) for structured table of contents.
+
+Downloadable maps are present in Releases section.
+
 ## Project structure
 
 - `_YYYY-topic/` - one directory per map, QGIS project with geographic data and historical description;
