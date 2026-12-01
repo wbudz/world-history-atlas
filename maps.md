@@ -1,12 +1,12 @@
 | Date | Name of map | Tag | Location | Type | GitHub release |
 |---|---|---|---|---|---|
-| Before 2 million years ago | Dawn of Man, Early hominins in Africa | `_2000000-dawn_of_man` | Africa | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_2000000-dawn_of_man |
-| 3.3-0.3 million years ago | Lower (Early) Paleolithic | `_300000-early_paleolithic` | Africa and Eurasia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_300000-early_paleolithic |
-| 300 000 - 50 000 BP | Middle Paleolithic in Eurasia, Middle Stone Age in Africa | `_50000-middle_paleolithic` | Africa, Eurasia, Australia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_50000-middle_paleolithic |
-| 50 000 - 20 000 BP | Upper Paleolithic in Eurasia, Later Stone Age in Africa | `_20000-late_paleolithic` | Africa, Eurasia, Australia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_20000-late_paleolithic |
-| 20 000 - 8000 BCE | Paleoindian Americas in Lithic Stage | `_8000-americas_lithic_stage` | Americas | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_8000-americas_lithic_stage |
-| 18 000 - 8000 BCE | Late Upper Paleolithic and Early Mesolithic in Eurasia, Later Stone Age in Africa | `_8000-mesolithic` | Africa, Eurasia, Australia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_8000-mesolithic |
-| 9000-6000 BCE | Early Neolithic in East Asia | `_6000-east_asia_early_neolithic` | East Asia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_6000-east_asia_early_neolithic |
-| 7500 BCE | Early Neolithic in Southwest Asia (Ancient Near East) | `_7500-southwest_asia_early_neolithic` | Southwest Asia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_7500-southwest_asia_early_neolithic |
-| 6000 BCE | Late Neolithic in Southwest Asia (Ancient Near East) | `_6000-southwest_asia_late_neolithic` | Southwest Asia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_6000-southwest_asia_late_neolithic |
-| 5000 BCE | World in 5000 BCE | `_5000-world` | World | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_5000-world |
+| Before 2 million years ago | **Dawn of Man, Early hominins in Africa** | `_2000000-dawn_of_man` | Africa | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_2000000-dawn_of_man |
+| 3.3-0.3 million years ago | **Lower (Early) Paleolithic** | `_300000-early_paleolithic` | Africa and Eurasia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_300000-early_paleolithic |
+| 300 000 - 50 000 BP | **Middle Paleolithic in Eurasia, Middle Stone Age in Africa** | `_50000-middle_paleolithic` | Africa, Eurasia, Australia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_50000-middle_paleolithic |
+| 50 000 - 20 000 BP | **Upper Paleolithic in Eurasia, Later Stone Age in Africa** | `_20000-late_paleolithic` | Africa, Eurasia, Australia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_20000-late_paleolithic |
+| 20 000 - 8000 BCE | **Paleoindian Americas in Lithic Stage** | `_8000-americas_lithic_stage` | Americas | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_8000-americas_lithic_stage |
+| 18 000 - 8000 BCE | **Late Upper Paleolithic and Early Mesolithic in Eurasia, Later Stone Age in Africa** | `_8000-mesolithic` | Africa, Eurasia, Australia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_8000-mesolithic |
+| 9000-6000 BCE | **Early Neolithic in East Asia** | `_6000-east_asia_early_neolithic` | East Asia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_6000-east_asia_early_neolithic |
+| 7500 BCE | **Early Neolithic in Southwest Asia (Ancient Near East)** | `_7500-southwest_asia_early_neolithic` | Southwest Asia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_7500-southwest_asia_early_neolithic |
+| 6000 BCE | **Late Neolithic in Southwest Asia (Ancient Near East)** | `_6000-southwest_asia_late_neolithic` | Southwest Asia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_6000-southwest_asia_late_neolithic |
+| 5000 BCE | **World in 5000 BCE** | `_5000-world` | World | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_5000-world |
