@@ -13,6 +13,7 @@ Lower Paleolithic is also period of successive dispersal of human ancestors out 
 
 # Notes
 * The map presents modern shapes of landmasses. Sea levels a few millions years ago were comparable to the current ones. Africa had similar shape as today, one difference being a land bridge in the place of modern Bab-el-Mandeb Strait, linking present Djibouti to Yemen. This might have eased migrations out of Horn of Africa (important region of development of early populations) northwards.
+
 # Sources
 Dispersal of Oldowan stone tools technology: https://www.cenieh.es/sites/default/files/inline-images/Infograph_NMT_ENG_2.jpg
 General information about development of stone tools: https://www.bradshawfoundation.com/origins/stone_tools.php
