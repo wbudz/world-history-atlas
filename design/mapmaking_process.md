@@ -22,6 +22,7 @@ Delete "Map 1: world-ocean-names".
 Click "Map 1: Frame" (topmost layer) and check X/Y origin. Select all objects and move them by these values so that topmost layer has X/Y origin = 0.
 Set world-shaded-relief to "Multiply".
 Go into non-label layers and set the last group (which is bounding rectangle) on top. Select all groups in a layer and set clip (Ctrl+M) // Choose Extensions --> History Atlas --> Clip Layers to Rectangles
+Remove unnecessary groups (groups having only single child object) // Choose Extensions --> History Atlas --> Remove unnecessary groups
 Self-clip bordered areas. // Choose Extensions --> History Atlas --> Selfclip Children
 Add/edit elements not supported well by QGIS:
 * patterned fills;
