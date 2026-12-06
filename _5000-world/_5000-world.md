@@ -28,6 +28,7 @@ World History Timeline inset data sourced from Wikipedia, in major part from pag
 Polygons represeting cultures on the map by default get Saturation of 40% and Value of 80% in HSV color model. Emphasis is done by setting Saturation to 50%, de-emphasis by lowering saturation to 20-30% and raising value to 90%.
 
 # Changelog
+2026-12-06: fixed: Cyprus is shown as settled land (adoption of agriculture)
 2026-11-22: initial version
 
 [^centres_of_origin]: https://en.wikipedia.org/wiki/Neolithic_Revolution#/media/File:Centres_of_origin_and_spread_of_agriculture.svg
