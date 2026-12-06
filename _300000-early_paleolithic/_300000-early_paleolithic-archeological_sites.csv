@@ -1,25 +1,25 @@
 lat;lon;name;emphasis;source;type;species;class;popular_findings_name;historicity_placement;historical-year-start;historical-year-end;valid-year-start;valid-year-end;historicity_dating;remains-age
--25.8951;27.8013;Malapa Cave;;https://en.wikipedia.org/wiki/Australopithecus_sediba;skeletal;Australopithecus sediba;Australopithecus;;historical;-1980000;-1980000;-1980000;-1800000;;1980000
-11.167;40.633;Hadar;;https://en.wikipedia.org/wiki/Lucy_(hominid);skeletal;Australopithecus afarensis;Australopithecus;Lucy;historical;-3200000;-3200000;-3300000;-2900000;;3200000
-11.0833;40.5833;Dikika;;https://en.wikipedia.org/wiki/Selam_(Australopithecus);skeletal;Australopithecus afarensis;Australopithecus;Selam;historical;-3300000;-3300000;-3300000;-2900000;;3300000
--26.0157;27.7346;Sterkfontein;;https://en.wikipedia.org/wiki/Mrs._Ples;skeletal;Australopithecus africanus;Australopithecus;Mrs. Ples;historical;-2350000;-2350000;-3300000;-2100000;;2350000
--27.5625;24.748056;Taung;;https://en.wikipedia.org/wiki/Taung_Child;skeletal;Australopithecus africanus;Australopithecus;Taung Child;historical;-2800000;-2800000;-3300000;-2100000;;2800000
--2.993613;35.35115;Olduvai Gorge;;https://en.wikipedia.org/wiki/OH_7;skeletal;Homo habilis;Homo habilis;;historical;-1750000;-1750000;-2300000;-1650000;;1750000
-3.947778;36.187222;Koobi Fora;;"https://en.wikipedia.org/wiki/KNM-ER_1813; https://en.wikipedia.org/wiki/Homo_rudolfensis#KNM-ER_1470";skeletal;Homo habilis, Homo rudolfensis;Homo habilis;;historical;-1900000;-1900000;-2300000;-1650000;;1900000
--26.0157;27.7346;Sterkfontein;;https://en.wikipedia.org/wiki/Sterkfontein;skeletal;Homo habilis;Homo habilis;;historical;-1800000;-1500000;-2300000;-1500000;;1650000
--25.929167;27.788889;Swartkrans;;https://en.wikipedia.org/wiki/Swartkrans;skeletal;Homo habilis;Homo habilis;;historical;-2100000;-1900000;-2300000;-1650000;;1900000
-3.9478;36.1872;Koobi Fora;;https://en.wikipedia.org/wiki/Koobi_Fora;skeletal;Homo ergaster;Homo erectus;;historical;-1800000;-1500000;-2000000;-300000;;1800000
-4.134;35.914;Nariokotome;;https://en.wikipedia.org/wiki/Turkana_Boy;skeletal;Homo erectus;Homo erectus;Turkana Boy;historical;-1600000;-1500000;-2000000;-300000;;1600000
--2.993613;35.35115;Olduvai Gorge;;https://en.wikipedia.org/wiki/Olduvai_Gorge;skeletal;Homo ergaster;Homo erectus;;historical;-1400000;-1400000;-2000000;-300000;;1400000
-10.2870;40.5300;Bouri Formation;;https://en.wikipedia.org/wiki/Daka_skull;skeletal;Homo erectus;Homo erectus;;historical;-1000000;-1000000;-2000000;-300000;;1000000
--7.45;110.833333;Sangiran;;"https://en.wikipedia.org/wiki/Sangiran; https://whc.unesco.org/en/list/593";skeletal;Homo erectus;Homo erectus;;historical;-1500000;-400000;-2000000;-300000;;1000000
--7.3743;111.3578;Trinil;;https://en.wikipedia.org/wiki/Java_Man;skeletal;Homo erectus;Homo erectus;Java Man;historical;-1490000;-700000;-2000000;-300000;;1000000
-39.689167;115.923889;Zhoukoudian;;"https://en.wikipedia.org/wiki/Zhoukoudian_Peking_Man_Site; https://en.wikipedia.org/wiki/Peking_Man";skeletal;Homo erectus;Homo erectus;Peking Man;historical;-700000;-300000;-2000000;-300000;;500000
-25.717778;101.861111;Yuanmou Basin;;https://en.wikipedia.org/wiki/Yuanmou_Man;skeletal;Homo erectus;Homo erectus;;historical;-1600000;-700000;-2000000;-300000;;1600000
-34.1835;109.4942;Gongwangling (Lantian);;"https://en.wikipedia.org/wiki/Lantian_Man; https://web.archive.org/web/20260912163628/https://www.ancient-origins.net/news-evolution-human-origins/new-dating-homo-erectus-skull-reclassifies-lantian-man-020118; https://web.archive.org/web/20260912164309/https://www.researchgate.net/figure/fig10_268527036";skeletal;Homo erectus;Homo erectus;;historical;-1650000;-684000;-2000000;-300000;;1630000
-31.750000;118.333333;Hexian;;"https://en.wikipedia.org/wiki/He_County#Archaeology; https://web.archive.org/web/20260912172114/https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0114265";skeletal;Homo erectus;Homo erectus;;historical;-437000;-387000;-2000000;-300000;;412000
-42.3525;-3.518333;Atapuerca;;https://en.wikipedia.org/wiki/Archaeological_site_of_Atapuerca;skeletal;Homo antecessor;Homo erectus;;historical;-1400000;-780000;-2000000;-300000;;850000
-41.55;13.516667;Ceprano;;https://en.wikipedia.org/wiki/Ceprano_Man;skeletal;Homo heidelbergensis;Homo erectus;;historical;-430000;-385000;-2000000;-300000;;400000
+-25.8951;27.8013;Malapa Cave;;https://en.wikipedia.org/wiki/Australopithecus_sediba;skeletal;Australopithecus sediba;Australopithecus;;historical;-1980000;-1980000;-1980000;-1800000;informed;1980000
+11.167;40.633;Hadar;;https://en.wikipedia.org/wiki/Lucy_(hominid);skeletal;Australopithecus afarensis;Australopithecus;Lucy;historical;-3200000;-3200000;-3300000;-2900000;informed;3200000
+11.0833;40.5833;Dikika;;https://en.wikipedia.org/wiki/Selam_(Australopithecus);skeletal;Australopithecus afarensis;Australopithecus;Selam;historical;-3300000;-3300000;-3300000;-2900000;informed;3300000
+-26.0157;27.7346;Sterkfontein;;https://en.wikipedia.org/wiki/Mrs._Ples;skeletal;Australopithecus africanus;Australopithecus;Mrs. Ples;historical;-2350000;-2350000;-3300000;-2100000;inconclusive;2350000
+-27.5625;24.748056;Taung;;https://en.wikipedia.org/wiki/Taung_Child;skeletal;Australopithecus africanus;Australopithecus;Taung Child;historical;-2800000;-2800000;-3300000;-2100000;inconclusive;2800000
+-2.993613;35.35115;Olduvai Gorge;;https://en.wikipedia.org/wiki/OH_7;skeletal;Homo habilis;Homo habilis;;historical;-1750000;-1750000;-2300000;-1650000;informed;1750000
+3.947778;36.187222;Koobi Fora;;"https://en.wikipedia.org/wiki/KNM-ER_1813; https://en.wikipedia.org/wiki/Homo_rudolfensis#KNM-ER_1470";skeletal;Homo habilis, Homo rudolfensis;Homo habilis;;historical;-1900000;-1900000;-2300000;-1650000;informed;1900000
+-26.0157;27.7346;Sterkfontein;;https://en.wikipedia.org/wiki/Sterkfontein;skeletal;Homo habilis;Homo habilis;;historical;-1800000;-1500000;-2300000;-1500000;inconclusive;1650000
+-25.929167;27.788889;Swartkrans;;https://en.wikipedia.org/wiki/Swartkrans;skeletal;Homo habilis;Homo habilis;;historical;-2100000;-1900000;-2300000;-1650000;inconclusive;1900000
+3.9478;36.1872;Koobi Fora;;https://en.wikipedia.org/wiki/Koobi_Fora;skeletal;Homo ergaster;Homo erectus;;historical;-1800000;-1500000;-2000000;-300000;inconclusive;1800000
+4.134;35.914;Nariokotome;;https://en.wikipedia.org/wiki/Turkana_Boy;skeletal;Homo erectus;Homo erectus;Turkana Boy;historical;-1600000;-1500000;-2000000;-300000;informed;1600000
+-2.993613;35.35115;Olduvai Gorge;;https://en.wikipedia.org/wiki/Olduvai_Gorge;skeletal;Homo ergaster;Homo erectus;;historical;-1400000;-1400000;-2000000;-300000;inconclusive;1400000
+10.2870;40.5300;Bouri Formation;;https://en.wikipedia.org/wiki/Daka_skull;skeletal;Homo erectus;Homo erectus;;historical;-1000000;-1000000;-2000000;-300000;informed;1000000
+-7.45;110.833333;Sangiran;;"https://en.wikipedia.org/wiki/Sangiran; https://whc.unesco.org/en/list/593";skeletal;Homo erectus;Homo erectus;;historical;-1500000;-400000;-2000000;-300000;informed;1000000
+-7.3743;111.3578;Trinil;;https://en.wikipedia.org/wiki/Java_Man;skeletal;Homo erectus;Homo erectus;Java Man;historical;-1490000;-700000;-2000000;-300000;inconclusive;1000000
+39.689167;115.923889;Zhoukoudian;;"https://en.wikipedia.org/wiki/Zhoukoudian_Peking_Man_Site; https://en.wikipedia.org/wiki/Peking_Man";skeletal;Homo erectus;Homo erectus;Peking Man;historical;-700000;-300000;-2000000;-300000;inconclusive;500000
+25.717778;101.861111;Yuanmou Basin;;https://en.wikipedia.org/wiki/Yuanmou_Man;skeletal;Homo erectus;Homo erectus;;historical;-1600000;-700000;-2000000;-300000;inconclusive;1600000
+34.1835;109.4942;Gongwangling (Lantian);;"https://en.wikipedia.org/wiki/Lantian_Man; https://web.archive.org/web/20260912163628/https://www.ancient-origins.net/news-evolution-human-origins/new-dating-homo-erectus-skull-reclassifies-lantian-man-020118; https://web.archive.org/web/20260912164309/https://www.researchgate.net/figure/fig10_268527036";skeletal;Homo erectus;Homo erectus;;historical;-1650000;-684000;-2000000;-300000;informed;1630000
+31.750000;118.333333;Hexian;;"https://en.wikipedia.org/wiki/He_County#Archaeology; https://web.archive.org/web/20260912172114/https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0114265";skeletal;Homo erectus;Homo erectus;;historical;-437000;-387000;-2000000;-300000;informed;412000
+42.3525;-3.518333;Atapuerca;;https://en.wikipedia.org/wiki/Archaeological_site_of_Atapuerca;skeletal;Homo antecessor;Homo erectus;;historical;-1400000;-780000;-2000000;-300000;inconclusive;850000
+41.55;13.516667;Ceprano;;https://en.wikipedia.org/wiki/Ceprano_Man;skeletal;Homo heidelbergensis;Homo erectus;;historical;-430000;-385000;-2000000;-300000;informed;400000
 3.9478;36.1872;Koobi Fora;;https://en.wikipedia.org/wiki/Oldowan;stone tools;;Oldowan;;historical;;;-2900000;-1700000;;
 41.3167;44.3500;Dmanisi;;https://en.wikipedia.org/wiki/Oldowan;stone tools;;Oldowan;;historical;;;-2900000;-1700000;;
 43.4939;3.4378;Lézignan-la-Cèbe;;https://en.wikipedia.org/wiki/Oldowan;stone tools;;Oldowan;;historical;;;-2900000;-1700000;;
