@@ -1,6 +1,6 @@
 # Key information
 When: 7000-4000 BCE
-What: Early and Middle of Neolithic in Europe
+What: Early and Middle Neolithic in Europe
 Where: Europe
 Type: prehistoric
 Scale: 1:15 000 000 (A3 landscape)
