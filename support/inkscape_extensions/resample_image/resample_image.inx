@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Resample Image</name>
+  <id>user.history_atlas.resample_image</id>
+  <param name="dpi" type="float" min="1" max="10000" precision="0" gui-text="DPI:">1200</param>
+  <param name="only_selected" type="bool" gui-text="Hide all except selected">true</param>
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="History Atlas"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">resample_image.py</command>
+  </script>
+</inkscape-extension>
