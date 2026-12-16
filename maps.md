@@ -10,3 +10,5 @@
 | 7500 BCE | **Early Neolithic in Southwest Asia (Ancient Near East)** | `_7500-southwest_asia_early_neolithic` | Southwest Asia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_7500-southwest_asia_early_neolithic |
 | 6000 BCE | **Late Neolithic in Southwest Asia (Ancient Near East)** | `_6000-southwest_asia_late_neolithic` | Southwest Asia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_6000-southwest_asia_late_neolithic |
 | 5000 BCE | **World in 5000 BCE** | `_5000-world` | World | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_5000-world |
+| 7000-4000 BCE | **Early and Middle Neolithic in Europe** | `_4000-europe_early_neolithic` | Europe | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_4000-europe_early_neolithic |
+| 4000 BCE | **Copper Age in Southwest Asia (Ancient Near East)** | `_4000-southwest_asia_copper_age` | Southwest Asia | prehistoric | https://github.com/wbudz/world-history-atlas/releases/tag/_4000-southwest_asia_copper_age |
